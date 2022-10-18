@@ -5,6 +5,8 @@ The main idea of the project was to check the effect of distance on the modular 
 
 [Presentation explanation](https://docs.google.com/presentation/d/1Kg62wiNwMekJXfy9yh0xLve2u3GG80Jh/edit#slide=id.p1)
 
+[rough sketch of paper](https://docs.google.com/document/d/1xUBK4ZBMAzLTv9JCY_cxVFeOTpbbVk4K/edit)
+
 # Folder breakdown:
 * R- All used code.
 * csvs- Every notable output saved as a csv.
