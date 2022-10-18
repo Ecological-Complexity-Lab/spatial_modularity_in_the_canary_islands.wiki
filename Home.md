@@ -125,6 +125,17 @@ This portion of code comes to compare the modular structure of the empirical net
 
 ***
 
+## only_islands_analysis
+### modularity analysis when only the islands are taken into consideration
+This portion of code deletes the mainland and only observes the islands while using hierarchical analysis for the modules. 
+* The mainland is deleted and only islands remain.
+* The islands were divided into 41 modules, two of which had sub-modules. 
+* The modules in the islands show a weak pattern of distance decay.
+
+Shuffling was not done for this analysis to test whether it is random (yet).
+
+*** 
+
 ## taxonomic_data
 ### taxonomic data on the species of the network for modularity analysis
 Does not have to be run unless research would want to include taxonomic analysis as a way to explain modularity. This part was not complete as we shifted from it a little while after checking this direction. 
