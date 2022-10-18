@@ -85,6 +85,10 @@ beta diversity is based both on turnover of species and turnover of interactions
 * For each pair of plant-pollinator species interacting with one another we compared those identities to see the number of co-occurrences they had and the number of times they interacted out of those co-occurrences (co-occurrences will always be equal or greater than interactions for a pair).
 * We shuffled the interactions among all co-occurrences so, for example, if a pair co-occurred in layers 1,3,4,6 and interacted only in layers 1,4, after the shuffling perhaps they interact now in layers 3,4 instead.
 * A multilayer network is built based on the new interactions and tested against the empirical network.
+* distance decay in the empirical network is compared to the distance decay shown in the 1000 iterations.
+* Statistical analysis is conducted to compare the R squared distribution of the null model versions and the empirical.
+* The null model version where interactions are shuffled is compared to the null model version where pollinators are shuffled to assess 
+the contribution of both beta diversity components- turnover in species and turnover in interactions.
 
 
 ***
