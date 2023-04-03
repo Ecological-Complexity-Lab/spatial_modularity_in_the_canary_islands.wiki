@@ -126,8 +126,34 @@ This portion of code comes to compare the modular structure of the empirical net
 * The modular structure (number of modules compared to sub modules) is compared between the null model and empirical networks.
 
 ***
+## layers_as_islands
+### the entire pipeline where the sites are aggregated into islands
+Every two adjacent sites were aggregated to reflect the number of interactions every pair of species had in the island. for example, if species 1 and 40 interacted 3 times in site 1 and 5 more times in site 2 that is adjacent to site 1, they interacted a total of 8 times in the entire island. after aggregating the interactions new intralayer weights were created to reflect the new total number of interactions every species had in the island and the new number of interactions it had with each partner. interlayer weights were also changed- interlayer edges between adjacent sites were deleted as they become an island. in addition, interlayer edges between islands were created based on the average between all 4 sites present in those 2 islands:
+* the distance between site 1 in island A and site 1 in island B.
+* the distance between site 2 in island A and site 1 in island B.
+* the distance between site 1 in island A and site 2 in island B.
+* the distance between site 2 in island A and site 2 in island B.
+the actual distances between sites 1 and 2 in each island are negligable compared to the distances between islands (~50 meters compared to ~250 km) so using an average of all 4 distances should not affect the results too much. 
+The interlayer edge distribution changed due to these changes as the new shortest distance in the network is now much bigger and thus much closer to the distances between the other islands. 
+![interlayers_island_site](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/blob/main/graphs/layers_as_islands_and_not_sites/interlayer%20edges%20distribution%20as%20sites%20and%20islands.png)
 
-## only_islands_analysis
+Distance decay in species between the islands was not very different from the distance decay between the sites and still showed a similar slope.
+
+![distance_decay_in_species](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/blob/main/graphs/layers_as_islands_and_not_sites/distance_decay_in_species_islands_as_layers.png)
+
+There were a total of 88 modules in the new version. distance decay in modules showed a similar slope to the data where sites are layers.
+
+![distance_decay_in_modules](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/blob/main/graphs/layers_as_islands_and_not_sites/distance%20decay%20in%20modules%20islands%20as%20layers.png)
+
+### shut_pols_plants_both
+found inside the same code file as the rest of the analysis. The same 3 versions of the network were created (shuffling plants, pollinators and both) using islands instead of sites here as well. Shuffling the species still showed the same trend in distance decay of species- plants contribute less to the breakage of distance decay in species, pollinators contribute more and only when both plants and pollinators are shuffled distance decay breaks completely. 
+
+![distance_decay_nulls](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/blob/main/graphs/layers_as_islands_and_not_sites/distance%20decay%20in%20species%20null%20vs%20empirical%20islands%20as%20layers.png)
+
+***
+
+## only_islands_analysis- do not use.
+analysis was done incorrectly. if you want to create a new one use the base in layers_as_islands and delete the mainland.
 ### modularity analysis when only the islands are taken into consideration
 This portion of code deletes the mainland and only observes the islands while using hierarchical analysis for the modules. 
 * The mainland is deleted and only islands remain.
@@ -147,19 +173,6 @@ Does not have to be run unless research would want to include taxonomic analysis
 1. [Trautwein et al 2012](https://pubmed.ncbi.nlm.nih.gov/22149269/)- Hexapoda.
 2. [Lozano-Fernandez et al 2019](https://academic.oup.com/gbe/article/11/8/2055/5528088)- Distinction between Hexapoda and Chelicerata.
 3. [Zeng et al 2017](https://pubmed.ncbi.nlm.nih.gov/28294342/)- Monocots and Eudicots.
-
-***
-
-## layers_as_islands
-### the entire pipeline where the sites are aggregated into islands
-Every two adjacent sites were aggregated to reflect the number of interactions every pair of species had in the island. for example, if species 1 and 40 interacted 3 times in site 1 and 5 more times in site 2 that is adjacent to site 1, they interacted a total of 8 times in the entire island. after aggregating the interactions new intralayer weights were created to reflect the new total number of interactions every species had in the island and the new number of interactions it had with each partner. interlayer weights were also changed- interlayer edges between adjacent sites were deleted as they become an island. in addition, interlayer edges between islands were created based on the average between all 4 sites present in those 2 islands:
-* the distance between site 1 in island A and site 1 in island B.
-* the distance between site 2 in island A and site 1 in island B.
-* the distance between site 1 in island A and site 2 in island B.
-* the distance between site 2 in island A and site 2 in island B.
-the actual distances between sites 1 and 2 in each island are negligable compared to the distances between islands (~50 meters compared to ~300 km) so using an average of all 4 distances should not affect the results too much. 
-The interlayer edge distribution changed due to these changes as the new shortest distance in the network is now much bigger and thus much closer to the distances between the other islands. 
-Distance decay in species between the islands was not very different from the distance decay between the sites and still showed a similar slope. There were a total of 88 modules in the new version. distance decay in modules still showed 
 
 # Not used
 Different ideas we ended up discarding:
