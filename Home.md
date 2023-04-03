@@ -23,7 +23,7 @@ This portion of code is meant to run prior to most analysis as it contains funct
 * Before every function there is an explanation of the intention of the function or what it calculates.  
 
 # R (pipeline):
-## organization_dryad_network 
+## 1_organization_dryad_network 
 ### Organization code
 This portion of code organizes data sets produced by the original research for us to use.
 * Gets an interactions csv organized by Noa Fridman based on the interactions recorded and documented in the original research. Also gets a csv of the distanced between the different sites (layers). 
@@ -31,7 +31,7 @@ This portion of code organizes data sets produced by the original research for u
 
 ***
 
-## dryad_multilayer
+## 2_dryad_multilayer
 fixed distance decay in modules
 ### Multilayer building code
 This portion of code normalizes the interlayer edges and intralayer edges on the same scale and creates a multilayer network on which is conducts modularity analysis.
@@ -44,7 +44,7 @@ This portion of code normalizes the interlayer edges and intralayer edges on the
 
 ***
 
-## shuf_pols_plants_both
+## 3_shuf_pols_plants_both
 fixed distance decay in modules- uses functions
 ### Empirical vs shuffle comparing code
 This portion of code comes to compare patterns observed in the empirical network to null model versions where the species are switched between layers to assess whether the patterns might appear in random.
@@ -64,7 +64,7 @@ This portion of code comes to compare patterns observed in the empirical network
 
 ***
 
-## classic_shuffle_within_layers
+## 4_classic_shuffle_within_layers
 ### Empirical vs shuffle within layers comparing code
 This portion of code comes to compare the empirical network to a null version network where interactions are shuffled within their layers in order to prove that the interlayer shuffling that breaks the distance decay in species is the reason for the break in distance decay in modules.
 * Each layer is shuffled within itself using r00_samp which preserves the total sum of interactions. 1000 iterations are created this way.
@@ -75,7 +75,7 @@ This portion of code comes to compare the empirical network to a null version ne
 
 ***
 
-## uniform_vs_empirical
+## 5_uniform_vs_empirical
 ### Empirical vs uniform comparing code
 This portion of code comes to show the effect of distance on modularity in a different way when all interlayer edges have a uniform value (as if all layers are the same distance from one another). 
 * Interlayer edges are set to a uniform value (the median) and a multilayer network is created. 
@@ -83,7 +83,7 @@ This portion of code comes to show the effect of distance on modularity in a dif
 
 ***
 
-## shuf_interactions_between_layers
+## 6_shuf_interactions_between_layers
 ### Shuffling interactions between the different layers
 beta diversity is based both on turnover of species and turnover of interactions. the previous null models presented where species were shuffled among the different layers comes to test the first half of the factors affecting beta diversity, while this analysis comes to test the second half- the interactions half.
 * We established the number of layers each species is found in and their identities.
@@ -98,7 +98,7 @@ the contribution of both beta diversity components- turnover in species and turn
 
 ***
 
-## hierarchical_analysis
+## 7_hierarchical_analysis
 ### Hierarchical network for the empirical network
 This portion of the code comes to create a hierarchical version for the network by allowing the algorithm to find modules within modules. 
 * A hierarchical multilayer network is created based on the empirical data.
@@ -107,7 +107,7 @@ This portion of the code comes to create a hierarchical version for the network 
 
 ***
 
-## hierarchical_shuf_analysis
+## 8_hierarchical_shuf_analysis
 ### Hierarchical empirical vs shuffle comparing code
 This portion of code comes to compare the empirical network when hierarchy analysis is allowed to the 3 null model versions of the network where species are shuffled between layers. 
 * Hierarchical networks are created based on the 3 shuffled edge lists. 
@@ -121,7 +121,7 @@ This portion of code comes to compare the empirical network when hierarchy analy
 
 ***
 
-## hierachical_uniform_vs_empirical
+## 9_hierachical_uniform_vs_empirical
 ### Hierarchical empirical vs uniform comparing code
 This portion of code comes to compare the modular structure of the empirical network to that found in the null model version where all the interlayer edges are uniform.
 * Interlayer edges are set to a uniform value (the median) and a hierarchical multilayer network is created. 
@@ -130,6 +130,7 @@ This portion of code comes to compare the modular structure of the empirical net
 
 ***
 ## layers_as_islands
+fixed distance decay in modules
 ### the entire pipeline where the sites are aggregated into islands
 Every two adjacent sites were aggregated to reflect the number of interactions every pair of species had in the island. for example, if species 1 and 40 interacted 3 times in site 1 and 5 more times in site 2 that is adjacent to site 1, they interacted a total of 8 times in the entire island. after aggregating the interactions new intralayer weights were created to reflect the new total number of interactions every species had in the island and the new number of interactions it had with each partner. interlayer weights were also changed- interlayer edges between adjacent sites were deleted as they become an island. in addition, interlayer edges between islands were created based on the average between all 4 sites present in those 2 islands:
 * the distance between site 1 in island A and site 1 in island B.
