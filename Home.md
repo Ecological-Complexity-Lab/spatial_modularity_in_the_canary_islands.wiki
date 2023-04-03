@@ -148,6 +148,19 @@ Does not have to be run unless research would want to include taxonomic analysis
 2. [Lozano-Fernandez et al 2019](https://academic.oup.com/gbe/article/11/8/2055/5528088)- Distinction between Hexapoda and Chelicerata.
 3. [Zeng et al 2017](https://pubmed.ncbi.nlm.nih.gov/28294342/)- Monocots and Eudicots.
 
+***
+
+## layers_as_islands
+### the entire pipeline where the sites are aggregated into islands
+Every two adjacent sites were aggregated to reflect the number of interactions every pair of species had in the island. for example, if species 1 and 40 interacted 3 times in site 1 and 5 more times in site 2 that is adjacent to site 1, they interacted a total of 8 times in the entire island. after aggregating the interactions new intralayer weights were created to reflect the new total number of interactions every species had in the island and the new number of interactions it had with each partner. interlayer weights were also changed- interlayer edges between adjacent sites were deleted as they become an island. in addition, interlayer edges between islands were created based on the average between all 4 sites present in those 2 islands:
+* the distance between site 1 in island A and site 1 in island B.
+* the distance between site 2 in island A and site 1 in island B.
+* the distance between site 1 in island A and site 2 in island B.
+* the distance between site 2 in island A and site 2 in island B.
+the actual distances between sites 1 and 2 in each island are negligable compared to the distances between islands (~50 meters compared to ~300 km) so using an average of all 4 distances should not affect the results too much. 
+The interlayer edge distribution changed due to these changes as the new shortest distance in the network is now much bigger and thus much closer to the distances between the other islands. 
+Distance decay in species between the islands was not very different from the distance decay between the sites and still showed a similar slope. There were a total of 88 modules in the new version. distance decay in modules still showed 
+
 # Not used
 Different ideas we ended up discarding:
 
