@@ -16,6 +16,7 @@ The main idea of the project was to check the effect of distance on the modular 
 
 # R (utility):
 ## functions
+fixed distance decay in modules
 ### Functions used for multiple analysis
 This portion of code is meant to run prior to most analysis as it contains function used in more than one analysis. 
 * The functions are organized by their main goal (comparing regressions lines or analysis having to do with modularity for example).
@@ -31,6 +32,7 @@ This portion of code organizes data sets produced by the original research for u
 ***
 
 ## dryad_multilayer
+fixed distance decay in modules
 ### Multilayer building code
 This portion of code normalizes the interlayer edges and intralayer edges on the same scale and creates a multilayer network on which is conducts modularity analysis.
 * Gets the interlayer and intralayer data organized prior and normalizes the weights of the intralayer edges so both interlayer edges and intralayer edges are found between 0 and 1. 
@@ -43,6 +45,7 @@ This portion of code normalizes the interlayer edges and intralayer edges on the
 ***
 
 ## shuf_pols_plants_both
+fixed distance decay in modules- uses functions
 ### Empirical vs shuffle comparing code
 This portion of code comes to compare patterns observed in the empirical network to null model versions where the species are switched between layers to assess whether the patterns might appear in random.
 * Shuffles the empirical network between layers to create 3 versions of the null model where shuffling is conducted between layers:
