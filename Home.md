@@ -3,10 +3,9 @@ Our goal is to test for distance decay in structure between communities using sp
 
 # Folder breakdown:
 * R- All used code.
-* csvs- Every notable output saved as a csv.
+* csvs_nuevo- Every notable output saved as a csv.
 * graphs- Every graph created as a part of this project.
-* HPC- Every csv and piece of code needed for running code portions on the HPC.
-* not_used- Every analysis we ended up discarding (code and graphs).
+
 
 # R (utility):
 ## functions
