@@ -15,17 +15,17 @@ This portion of the code contains functions used in more than one analysis.
 
 # R (pipeline):
 ## Empirical
-This code turns the data into a multilayer network with 7 layers (locations as layers) and tests distance decay in module composition of the empirical network.
-* Gets an interactions csv organized by Noa Fridman based on the interactions recorded and documented in the original research. Also gets a csv of the distance between locations (layers). 
+This code turns the data into a multilayer network with 5 layers (islands as layers) and tests distance decay in module composition of the empirical network.
+* Gets an interactions csv organized by Noa Fridman based on the interactions recorded and documented in the original research. Also gets a csv of the distance between islands (layers). 
 * Creates interlayer and intralayer edges data and normalizes the weights between 0 and 1.
 * Interlayers and intralayers edges, nodes, and layers are combined into a multilayer network.
-* Modularity analysis is conducted. It also contains basic exploratory analysis regarding modules such as the number of shared modules between locations.
+* Modularity analysis is conducted. It also contains basic exploratory analysis regarding modules such as the number of shared modules between islands.
 * Tests distance decay in module composition in the empirical network.
 
 ***
 
 ## Null_M1
-This portion of the code runs the null model M<sub>1</sub>, in which we shuffled species between layers in one of 3 versions:
+This portion of the code runs the null model M<sub>1</sub>, in which we shuffled species between islands (layers) in one of 3 versions:
  1. shuffling plants among themselves
  2. shuffling pollinators among themselves
  3. shuffling plants among themselves and then pollinators among themselves
@@ -35,7 +35,7 @@ The shuffled networks are then compared to the empirical network to determine wh
 ***
 
 ## Null_M2
-This portion of the code runs the null model M<sub>2</sub>, in which we shuffled interactions between layers. 
+This portion of the code runs the null model M<sub>2</sub>, in which we shuffled interactions between islands (layers). 
 
 * We randomly shuffled interactions of each pair of species between all the layers in which they co-occur. For example, if a plant and a pollinator co-occurred in layers 1 and 3 but interacted only in layer 1, they would still co-occur in the same layers but may interact in layer 3 after shuffling. 
 
@@ -44,13 +44,8 @@ The shuffled networks are then compared to the empirical network to determine wh
 ***
 
 ## Null_M3
-This portion of the code runs the null model M<sub>3</sub>, in which we shuffled interactions within layers.
+This portion of the code runs the null model M<sub>3</sub>, in which we shuffled interactions within islands (layers).
 
 The shuffled networks are then compared to the empirical network to determine whether local factors influence the pattern found.
-
-***
-
-## Null_M4
-This portion of the code runs the null model M<sub>4</sub>, in which we set the weight of the already existing interlayer links to a uniform value ranging from 0.1 to 1. This allowed us to test if the extent to which species share partners across locations triggers distance decay in structure.
 
 
