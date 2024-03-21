@@ -42,7 +42,33 @@ These files were merged and converted into an edge list file "interactions.csv",
 | Fuerteventura_1 | GranCanaria_1   | 190517.2168  |
 
 
+
 ## Processed data:
 
-Our study focuses on insularity effects (large distance between islands) rather than on within-island connectivity or the geological age of sites. Therefore, we aggregated data from adjacent sites within an island by creating island-level networks that are the union of site-level interactions.
+Our study focuses on insularity effects (large distance between islands) rather than on within-island connectivity or the geological age of sites. Therefore, we aggregated data from adjacent sites within an island by creating island-level networks that are the union of site-level interactions. The main data were created and used as part of the study:
 
+
+* "dryad_edgelist_complete_ids_justislands.csv": The file contains the edge list of the empirical multilayer network using islands as layers. The format of the file:
+
+
+| layer_from | node_from | layer_to | node_to | weight              |
+|------------|-----------|----------|---------|---------------------|
+| 1          | 6         | 1        | 52      | 0.00746268656716418 |
+| 1          | 6         | 1        | 66      | 0.0298507462686567  |
+| 1          | 6         | 1        | 93      | 0.00746268656716418 |
+| 1          | 6         | 1        | 159     | 0.00746268656716418 |
+| 1          | 6         | 1        | 183     | 0.335820895522388   |
+| 1          | 7         | 1        | 48      | 0.0315457413249211  |
+
+
+
+* "distances_with_ids_justislands_as_layers.csv": The file contains distances between layers (islands). The format of the file:
+
+| layer_from | layer_to | mean_distance |
+|------------|----------|---------------|
+| 1          | 3        | 310640.4162   |
+| 4          | 3        | 72875.52795   |
+| 2          | 3        | 145159.7397   |
+| 5          | 3        | 151088.9308   |
+| 1          | 4        | 376892.6301   |
+| 1          | 2        | 190474.5988   |
