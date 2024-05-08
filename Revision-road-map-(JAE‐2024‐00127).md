@@ -1,0 +1,96 @@
+# Recommendation by the Subject Editor: 
+
+Two reviewers and myself have now assessed the manuscript, we all agree that the manuscript is interesting. However, we all have major concerns about the methods used, including the data sampling and statistical approach. Both reviewers agreed the field sampling needs to be better described as does the limitation of the data. Similarly, both reviewers and myself found the results and statistical approach confusing. Reviewer 2 went further holding major concerns about the validity of using R2. These issues are nontrivial and if they can be addressed will most likely require a reanalysis of the data. For these reasons I recommend at this stage that the manuscript be rejected but with a possibility of re-submission to give the authors the time and possibility to address the issues presented in what is an interesting study.
+
+**RE:** Thank you for the feedback. We have addressed the reviewers' comments, which indeed improved the quality of the manuscript. We present the point-by-point answers below.
+
+# Reviewer 1:
+The primary objective of this manuscript is to investigate the impact of geographical distance on the structure of a metacommunity. The authors leverage data from a prior study on pollination networks across five islands in the Canary archipelago. Employing a multilayer network framework, each island is treated as a distinct layer, allowing for an assessment of network structure. Specifically, the study examines multilayer-modularity to gauge similarity in module composition and its variation with inter-island distance. To unravel the mechanisms shaping network structure, the authors devise three null models, focusing on (1) species turnover, (2) interaction rewiring, and (3) local factors to elucidate the influence of distance on network configuration.
+
+The methodology employed (a multilayer network approach) to test the hypothesis of distance decay -defined as a reduction in similarity in species composition and interactions with increasing distance between locations- in community structure can be regarded as innovative, although it may seem rather obvious. **That is, given that distance decay in species and interactions between islands in this system had already been evidenced (Trojelsgaard et al., 2015) it seems ‘logical’ that the farther apart two islands are the less modules they will share**. Besides this, the developed null models are suitable for testing the hypotheses underlying the observed patterns. 
+However, my primary concern lies in the suitability of the island system chosen to test these hypotheses. I am skeptical about the inclusion of such diverse islands in the same multilayer network. 
+
+Sites with significant differences among them can obscure important patterns. Therefore, combining data on pollinator visits from various sites, such as those in Tenerife island, may yield different results compared to analyses without data pooling. This aspect warrants analysis and discussion in the paper (the order was changed to answer both comments together).
+
+**RE:**  Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands:
+
+1) Sites within islands are more similar (suffered similar processes) --> increase the pattern of distance decay
+
+2) Mixed effects: by considering sites within islands, they have mixed effects between distance and connectivity (e.g., fragmentation between sites within islands).
+
+
+
+
+Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
+
+
+**RE:** Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X.
+
+Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
+
+**RE:**
+
+You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
+
+**RE:** He/She is right. We should clarify this in the text.
+
+Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
+
+**RE:** Make the figure clearer and remove the reference.
+
+Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
+
+**RE:** ADD TO THE DISCUSSION SOME OF THE POINTS ADDRESSED BY THE REVIEWER (SAMPLING EFFORT, SITES,ETC.)
+
+
+# Reviewer 2:
+
+Through an innovative approach, the authors present very interesting results that will certainly be an important contribution to the field. They showed that the turnover in pollinators and plants due to the distance among oceanic islands has profound impacts on plant-pollinator network structure. However, the article has important issues that need to be addressed before it is fit to be published. Generally, the method descriptions need to be improved, especially the field sampling description and the statistical analysis, and some of the methods used need to be changed. In that regard, the authors present excessive hypothesis tests with a myriad of p-values kinds, sometimes with opposing meanings, making the interpretation of the results very convoluted. In some instances, they practically ignore some of the p-values to draw conclusions based on differences that were not tested. **The main problems are the test of the relationships of the shuffled data with the distance, and the use of the difference in R² as the benchmark to test the difference between the observed data and the null models**. I argue that testing the effect of the distance in the shuffled data does not help to answer their questions, and by doing so and presenting the results it only confuses authors and the reader. **They only need to get the fitted parameters, to use as null models for the relationship between the observed data and the distance**. Furthermore, this comparison should not be done over the differences in R², since this statistic measures the variance of the data, not the effect size. By using R² the authors essentially showed that the different kinds of shuffling produce more or less variation in the data, which has nothing to do with their objectives. **Thus, I suggest using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.** Therefore, my suggestion is major revisions. Attached you will find the reviewed document with specific comments on the text.
+
+Comments in the file:
+
+Line 119-120: Ok, however, a minimal description of the collection sites, such as the vegetation that was sampled, the size and conformation of sampling sites,  the equipment used for sampling, how many collectors and if there were more than one how the ability difference among them was balanced.
+
+**RE:** Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.
+
+Line 124-125: Refers to “Therefore, we aggregated data from  adjacent sites within an island (including the four sites in Tenerife, which were considered as two different islands (Tr.jelsgaard et al., 2013, 2015))” This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
+
+
+**RE:** Rephrase to improve clarify and add coordinates in the supplementary material.
+
+Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
+Please, clarify that in the text also.
+
+**RE:** Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it in the text.
+
+
+_Line 224-245:_ This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
+
+This is a convoluted way to test and present the results, and I encourage you to review this and find a way to simplify the reasoning.
+
+I think you do not need to test the relationship between the shuffled data and the distance. You only need the null model parameter for comparison with the observed data.
+
+More importantly, you should test the difference between the slopes, not the R². The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+
+---
+_Line 249:_ You are creating a mess for the readers by uneceçarely presenting two kinds of p-values with inverted meanings.
+
+You do not need to present a p-value for the null model. Only the p-value of the comparison between the null model and the empirical result is necessary.
+
+I strongly suggest eliminating all the hypothesis testing of distance over the shuffled data. If there is something crucial to be shown in that regard, you need to do it separately from the comparison between the observed and the null model.
+
+_Line 261-262:_ What is the meaning of this comparison...
+You should only be asking the question: "Is the slope parameter observed significantly different from the null model?"
+All the additional hypothesis testing just adds confusion.
+
+_Line 266-269:_ So, you made a bunch of hypothesis testing to ignore these results and draw a conclusion based on the slope difference to which you do not present a p-value? This goes to show that the only result that matters for your study is the difference in the slope from the empirical data to the null models. You should test these hypotheses, and not the others.
+
+_Fig. 4:_ The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+
+**RE:** I think we can answer all _these comments_ by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.
+
+---
+
+Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
+
+**RE:** Agree. Even if we are using the same predictor variable (distance) in all the models, standardizing it will increase consistency in comparison of the model performance across different datasets or subsets of data.
