@@ -72,6 +72,7 @@ This is a convoluted way to test and present the results, and I encourage you to
 I think you do not need to test the relationship between the shuffled data and the distance. You only need the null model parameter for comparison with the observed data.
 
 More importantly, you should test the difference between the slopes, not the R². The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+
 Line 249: You are creating a mess for the readers by uneceçarely presenting two kinds of p-values with inverted meanings.
 
 You do not need to present a p-value for the null model. Only the p-value of the comparison between the null model and the empirical result is necessary.
