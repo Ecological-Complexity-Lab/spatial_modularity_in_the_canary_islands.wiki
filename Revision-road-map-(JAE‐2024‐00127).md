@@ -87,6 +87,8 @@ Line 266-269: So, you made a bunch of hypothesis testing to ignore these results
 
 Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
+**RE:** _As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4._
+
 **RE:** _I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models._
 
 ---
