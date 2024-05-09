@@ -12,35 +12,34 @@ However, my primary concern lies in the suitability of the island system chosen 
 
 Sites with significant differences among them can obscure important patterns. Therefore, combining data on pollinator visits from various sites, such as those in Tenerife island, may yield different results compared to analyses without data pooling. This aspect warrants analysis and discussion in the paper (the order was changed to answer both comments together).
 
-**RE:**  Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands:
+**RE:** _ Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands:_
 
-1) Sites within islands are more similar (suffered similar processes) --> increase the pattern of distance decay
+_1) Sites within islands are more similar (suffered similar processes) --> increase the pattern of distance decay_
 
-2) Mixed effects: by considering sites within islands, they have mixed effects between distance and connectivity (e.g., fragmentation between sites within islands).
-
-
+_2) Mixed effects: by considering sites within islands, they have mixed effects between distance and connectivity (e.g., fragmentation between sites within islands)._
 
 
-- Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
+
+Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
 
-**RE:** Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X.
+**RE:** _Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X._
 
-- Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
+Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
 
-**RE:** The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring.  
+**RE:** _The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring. _ 
 
-- You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
+You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE:** He/She is right. We should clarify this in the text.
+**RE:** _He/She is right. We should clarify this in the text._
 
-- Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
+Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
-**RE:** Make the figure clearer and remove the reference.
+**RE:** _Make the figure clearer and remove the reference._
 
-- Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
+Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
 
-**RE:** ADD TO THE DISCUSSION SOME OF THE POINTS ADDRESSED BY THE REVIEWER (SAMPLING EFFORT, SITES,ETC.)
+**RE:** _ADD TO THE DISCUSSION SOME OF THE POINTS ADDRESSED BY THE REVIEWER (SAMPLING EFFORT, SITES,ETC.)_
 
 
 # Reviewer 2:
@@ -51,46 +50,46 @@ Comments in the file:
 
 Line 119-120: Ok, however, a minimal description of the collection sites, such as the vegetation that was sampled, the size and conformation of sampling sites,  the equipment used for sampling, how many collectors and if there were more than one how the ability difference among them was balanced.
 
-**RE:** Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.
+**RE:** _Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?._
 
 Line 124-125: Refers to “Therefore, we aggregated data from  adjacent sites within an island (including the four sites in Tenerife, which were considered as two different islands (Tr.jelsgaard et al., 2013, 2015))” This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
 
-
-**RE:** Rephrase to improve clarify and add coordinates in the supplementary material.
+**RE:** _Rephrase to improve clarify and add coordinates in the supplementary material._
 
 Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
 Please, clarify that in the text also.
 
-**RE:** Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it in the text.
+**RE:** _Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it in the text._
 
 
-_Line 224-245:_ This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
+
+---
+
+Line 224-245: This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
 
 This is a convoluted way to test and present the results, and I encourage you to review this and find a way to simplify the reasoning.
 
 I think you do not need to test the relationship between the shuffled data and the distance. You only need the null model parameter for comparison with the observed data.
 
 More importantly, you should test the difference between the slopes, not the R². The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
-
----
-_Line 249:_ You are creating a mess for the readers by uneceçarely presenting two kinds of p-values with inverted meanings.
+Line 249: You are creating a mess for the readers by uneceçarely presenting two kinds of p-values with inverted meanings.
 
 You do not need to present a p-value for the null model. Only the p-value of the comparison between the null model and the empirical result is necessary.
 
 I strongly suggest eliminating all the hypothesis testing of distance over the shuffled data. If there is something crucial to be shown in that regard, you need to do it separately from the comparison between the observed and the null model.
 
-_Line 261-262:_ What is the meaning of this comparison...
+Line 261-262: What is the meaning of this comparison...
 You should only be asking the question: "Is the slope parameter observed significantly different from the null model?"
 All the additional hypothesis testing just adds confusion.
 
-_Line 266-269:_ So, you made a bunch of hypothesis testing to ignore these results and draw a conclusion based on the slope difference to which you do not present a p-value? This goes to show that the only result that matters for your study is the difference in the slope from the empirical data to the null models. You should test these hypotheses, and not the others.
+Line 266-269: So, you made a bunch of hypothesis testing to ignore these results and draw a conclusion based on the slope difference to which you do not present a p-value? This goes to show that the only result that matters for your study is the difference in the slope from the empirical data to the null models. You should test these hypotheses, and not the others.
 
-_Fig. 4:_ The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
-**RE:** I think we can answer all _these comments_ by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.
+**RE:** _I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models._
 
 ---
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
 
-**RE:** Agree. Even if we are using the same predictor variable (distance) in all the models, standardizing it will increase consistency in comparison of the model performance across different datasets or subsets of data.
+**RE:** _Agree. Even if we are using the same predictor variable (distance) in all the models, standardizing it will increase consistency in comparison of the model performance across different datasets or subsets of data._
