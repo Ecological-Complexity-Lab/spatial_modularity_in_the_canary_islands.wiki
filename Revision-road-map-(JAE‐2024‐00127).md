@@ -1,11 +1,11 @@
 # Recommendation by the Subject Editor: 
 
-Two reviewers and myself have now assessed the manuscript, we all agree that the manuscript is interesting. However, we all have major concerns about the methods used, including the data sampling and statistical approach. Both reviewers agreed the field sampling needs to be better described as does the limitation of the data. Similarly, both reviewers and myself found the results and statistical approach confusing. Reviewer 2 went further holding major concerns about the validity of using R2. These issues are nontrivial and if they can be addressed will most likely require a reanalysis of the data. For these reasons I recommend at this stage that the manuscript be rejected but with a possibility of re-submission to give the authors the time and possibility to address the issues presented in what is an interesting study.
+- Two reviewers and myself have now assessed the manuscript, we all agree that the manuscript is interesting. However, we all have major concerns about the methods used, including the data sampling and statistical approach. Both reviewers agreed the field sampling needs to be better described as does the limitation of the data. Similarly, both reviewers and myself found the results and statistical approach confusing. Reviewer 2 went further holding major concerns about the validity of using R2. These issues are nontrivial and if they can be addressed will most likely require a reanalysis of the data. For these reasons I recommend at this stage that the manuscript be rejected but with a possibility of re-submission to give the authors the time and possibility to address the issues presented in what is an interesting study.
 
 **RE:** Thank you for the feedback. We have addressed the reviewers' comments, which indeed improved the quality of the manuscript. We present the point-by-point answers below.
 
 # Reviewer 1:
-The primary objective of this manuscript is to investigate the impact of geographical distance on the structure of a metacommunity. The authors leverage data from a prior study on pollination networks across five islands in the Canary archipelago. Employing a multilayer network framework, each island is treated as a distinct layer, allowing for an assessment of network structure. Specifically, the study examines multilayer-modularity to gauge similarity in module composition and its variation with inter-island distance. To unravel the mechanisms shaping network structure, the authors devise three null models, focusing on (1) species turnover, (2) interaction rewiring, and (3) local factors to elucidate the influence of distance on network configuration.
+- The primary objective of this manuscript is to investigate the impact of geographical distance on the structure of a metacommunity. The authors leverage data from a prior study on pollination networks across five islands in the Canary archipelago. Employing a multilayer network framework, each island is treated as a distinct layer, allowing for an assessment of network structure. Specifically, the study examines multilayer-modularity to gauge similarity in module composition and its variation with inter-island distance. To unravel the mechanisms shaping network structure, the authors devise three null models, focusing on (1) species turnover, (2) interaction rewiring, and (3) local factors to elucidate the influence of distance on network configuration.
 
 The methodology employed (a multilayer network approach) to test the hypothesis of distance decay -defined as a reduction in similarity in species composition and interactions with increasing distance between locations- in community structure can be regarded as innovative, although it may seem rather obvious. **That is, given that distance decay in species and interactions between islands in this system had already been evidenced (Trojelsgaard et al., 2015) it seems ‘logical’ that the farther apart two islands are the less modules they will share**. Besides this, the developed null models are suitable for testing the hypotheses underlying the observed patterns. 
 However, my primary concern lies in the suitability of the island system chosen to test these hypotheses. I am skeptical about the inclusion of such diverse islands in the same multilayer network. 
@@ -21,24 +21,24 @@ Sites with significant differences among them can obscure important patterns. Th
 
 
 
-Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
+- Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
 
 **RE:** Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X.
 
-Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
+- Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
 
 **RE:** The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring.  
 
-You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
+- You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
 **RE:** He/She is right. We should clarify this in the text.
 
-Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
+- Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
 **RE:** Make the figure clearer and remove the reference.
 
-Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
+- Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
 
 **RE:** ADD TO THE DISCUSSION SOME OF THE POINTS ADDRESSED BY THE REVIEWER (SAMPLING EFFORT, SITES,ETC.)
 
