@@ -95,7 +95,7 @@ Fig. 4: The R² denotes variation, not effect size. You are showing that the dif
 
 Fig. 3:This is very confusing. What panels? Is the empirical model a type of Null Model? Why do you use the letter "M" to indicate the null models? I suggest you change the legend title to "Models", and use the letter "N" to indicate the null models, or even an acronym to help the reader's memory.
 
-**RE:** _Thank you for the suggestion. We changed the legend title and letters representing the null models. #lines [^1]_
+**RE:** _Thank you for the suggestion. We changed the legend title and letters representing the null models along the manuscript. iN #lines [^1]_
 
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
