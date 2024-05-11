@@ -108,5 +108,5 @@ Table 2: Standardized parameters would be more meaningful. You can obtain those 
 FIGURE WITH BOTH RESULTS
 
 
-**Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers.**
+**Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier to readers.**
 
