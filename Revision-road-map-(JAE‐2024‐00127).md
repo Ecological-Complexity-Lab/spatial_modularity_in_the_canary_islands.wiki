@@ -2,7 +2,7 @@
 
 Two reviewers and myself have now assessed the manuscript, we all agree that the manuscript is interesting. However, we all have major concerns about the methods used, including the data sampling and statistical approach. Both reviewers agreed the field sampling needs to be better described as does the limitation of the data. Similarly, both reviewers and myself found the results and statistical approach confusing. Reviewer 2 went further holding major concerns about the validity of using R2. These issues are nontrivial and if they can be addressed will most likely require a reanalysis of the data. For these reasons I recommend at this stage that the manuscript be rejected but with a possibility of re-submission to give the authors the time and possibility to address the issues presented in what is an interesting study.
 
-**RE:** _Thank you for the feedback. We have addressed the reviewers' comments, which indeed improved the quality of the manuscript. We present the point-by-point answers below._
+**RE: Thank you for the feedback. We have addressed the reviewers' comments, which indeed improved the quality of the manuscript. We present the point-by-point answers below.**
 
 # Reviewer 1:
 The primary objective of this manuscript is to investigate the impact of geographical distance on the structure of a metacommunity. The authors leverage data from a prior study on pollination networks across five islands in the Canary archipelago. Employing a multilayer network framework, each island is treated as a distinct layer, allowing for an assessment of network structure. Specifically, the study examines multilayer-modularity to gauge similarity in module composition and its variation with inter-island distance. To unravel the mechanisms shaping network structure, the authors devise three null models, focusing on (1) species turnover, (2) interaction rewiring, and (3) local factors to elucidate the influence of distance on network configuration.
@@ -23,23 +23,23 @@ _2) Mixed effects: by considering sites within islands, they have mixed effects 
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
 
-**RE:** _Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X._
+**RE: Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X.**
 
 Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
 
-**RE:** _The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring._ 
+**RE: The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring.** 
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE:** _He/She is right. We should clarify this in the text._
+**RE: He/She is right. We should clarify this in the text.**
 
 Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
-**RE:** _Make the figure clearer and remove the reference._
+**RE: Make the figure clearer and remove the reference.**
 
 Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
 
-**RE:** _ADD TO THE DISCUSSION SOME OF THE POINTS ADDRESSED BY THE REVIEWER (SAMPLING EFFORT, SITES,ETC.)_
+**RE: ADD TO THE DISCUSSION SOME OF THE POINTS ADDRESSED BY THE REVIEWER (SAMPLING EFFORT, SITES,ETC.)**
 
 
 # Reviewer 2:
@@ -50,16 +50,16 @@ Comments in the file:
 
 Line 119-120: Ok, however, a minimal description of the collection sites, such as the vegetation that was sampled, the size and conformation of sampling sites,  the equipment used for sampling, how many collectors and if there were more than one how the ability difference among them was balanced.
 
-**RE:** _Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?._
+**RE: Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.**
 
 Line 124-125: Refers to “Therefore, we aggregated data from  adjacent sites within an island (including the four sites in Tenerife, which were considered as two different islands (Tr.jelsgaard et al., 2013, 2015))” This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
 
-**RE:** _Rephrase to improve clarify and add coordinates in the supplementary material._
+**RE: Rephrase to improve clarify and add coordinates in the supplementary material.**
 
 Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
 Please, clarify that in the text also.
 
-**RE:** _Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it to the text. It reads: "This null model alters the species labels and the interlayer structure, but it preserves the intralayer structure. This is because the species that are swapped retain the interactions of the species they replace in the network."_ #Line ^2
+**RE: Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it to the text. It reads: "This null model alters the species labels and the interlayer structure, but it preserves the intralayer structure. This is because the species that are swapped retain the interactions of the species they replace in the network." #Line ^2**
 
 
 
@@ -87,26 +87,26 @@ Line 266-269: So, you made a bunch of hypothesis testing to ignore these results
 
 Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
-**RE:** _As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4._
+**RE: As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4.**
 
-**RE:** _I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models._
+**RE: I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.**
 
 ---
 
 Fig. 3:This is very confusing. What panels? Is the empirical model a type of Null Model? Why do you use the letter "M" to indicate the null models? I suggest you change the legend title to "Models", and use the letter "N" to indicate the null models, or even an acronym to help the reader's memory.
 
-**RE:** _Thank you for the suggestion. We changed the legend title and letters representing the null models along the manuscript. iN #lines [^1]_
+**RE: Thank you for the suggestion. We changed the legend title and letters representing the null models along the manuscript in #lines [^1]**
 
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
 
-**RE:** _Following your advice, we recalculated each model with standardized variables. We have included these results in this response letter for you to review._
+**RE: Following your advice, we recalculated each model with standardized variables. We have included these results in this response letter for you to review.**
 
-_Although the standardized results change the numerical values of the coefficients, they do not change the overall pattern and conclusions of our analysis. In our manuscript, we have chosen to present the results with the original, non-standardized variables. We believe this approach makes it easier for readers to understand the actual impact of distance decay in structure. Below, we have included both the standardized and non-standardized results in this response to illustrate the robustness of our findings across both scales and to show that the main conclusions are consistent irrespective of the approach used._
+**Although the standardized results change the numerical values of the coefficients, they do not change the overall pattern and conclusions of our analysis. In our manuscript, we have chosen to present the results with the original, non-standardized variables. We believe this approach makes it easier for readers to understand the actual impact of distance decay in structure. Below, we have included both the standardized and non-standardized results in this response to illustrate the robustness of our findings across both scales and to show that the main conclusions are consistent irrespective of the approach used.**
 
 
 FIGURE WITH BOTH RESULTS
 
 
-_Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers._
+**Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers.**
 
