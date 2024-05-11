@@ -108,5 +108,5 @@ Although the standardized results change the numerical values of the coefficient
 FIGURE WITH BOTH RESULTS
 
 
-Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers.
+Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers._
 
