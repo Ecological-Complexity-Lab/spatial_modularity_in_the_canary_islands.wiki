@@ -104,10 +104,9 @@ Table 2: Standardized parameters would be more meaningful. You can obtain those 
 
 **Although the standardized results change the numerical values of the coefficients, they do not change the overall pattern and conclusions of our analysis. In our manuscript, we have chosen to present the results with the original, non-standardized variables. We believe this approach makes it easier for readers to understand the actual impact of distance decay in structure. Below, we have included both the standardized and non-standardized results in this response to illustrate the robustness of our findings across both scales and to show that the main conclusions are consistent irrespective of the approach used.**
 
+![image](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/assets/87443797/9c4766f0-2e0e-4191-a8ad-d9547f4f4b5d)
 
-
-FIGURE WITH BOTH RESULTS
-
+##### Figure x. Comparison of slopes between the empirical network and null models with and without scaling the predictor variable. Colored density plots represent the distribution of slopes values resulting from linear regressions on distance matrices, performed on shuffled networks. The slope of the empirical network is depicted with the red vertical dashed line. Each column represents a different type of null model. In (A), plants ($NM_1^P$, green), pollinators ($NM_1^A$, purple) or both species ($NM_1^{AP}$, light blue) were shuffled between islands. In (B) and (C), interactions were shuffled between islands ($NM_2$, yellow) and within each island ($NM_3$, pink), respectively. The top and bottom rows of plots show results with and without scaling the predictor variable, respectively.
 
 **Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier to readers.**
 
