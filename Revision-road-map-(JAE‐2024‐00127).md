@@ -105,6 +105,7 @@ Table 2: Standardized parameters would be more meaningful. You can obtain those 
 **Although the standardized results change the numerical values of the coefficients, they do not change the overall pattern and conclusions of our analysis. In our manuscript, we have chosen to present the results with the original, non-standardized variables. We believe this approach makes it easier for readers to understand the actual impact of distance decay in structure. Below, we have included both the standardized and non-standardized results in this response to illustrate the robustness of our findings across both scales and to show that the main conclusions are consistent irrespective of the approach used.**
 
 
+
 FIGURE WITH BOTH RESULTS
 
 
