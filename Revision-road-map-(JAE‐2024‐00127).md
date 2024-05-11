@@ -100,4 +100,16 @@ Fig. 3:This is very confusing. What panels? Is the empirical model a type of Nul
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
 
-**RE:** _Agree. Even if we are using the same predictor variable (distance) in all the models, standardizing it will increase consistency in comparison of the model performance across different datasets or subsets of data._
+**RE:** _ Following your advice, we recalculated each model with standardized variables. We have included these results in this response letter for you to review.
+
+Although the standardized results change the numerical values of the coefficients, they do not change the overall pattern and conclusions of our analysis. In our manuscript, we have chosen to present the results with the original, non-standardized variables. We believe this approach makes it easier for readers to understand the actual impact of distance decay in structure. We have included both the standardized and non-standardized results in this response to illustrate the robustness of our findings across both scales and to show that the main conclusions are consistent irrespective of the approach used.
+
+
+FIGURE WITH BOTH RESULTS
+
+In addition, we have removed Table 2 from the manuscript to simplify the reading because, as you suggested, only the comparison between each null model and the empirical results is necessary. 
+
+
+ou do not need to present a p-value for the null model. Only the p-value of the comparison between the null model and the empirical result is necessary.
+
+I strongly suggest eliminating all the hypothesis testing of distance over the shuffled data. If there is something crucial to be shown in that regard, you need to do it separately from the comparison between the observed and the null model.
