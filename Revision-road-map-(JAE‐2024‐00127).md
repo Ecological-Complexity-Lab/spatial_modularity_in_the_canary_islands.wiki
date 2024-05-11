@@ -59,7 +59,7 @@ Line 124-125: Refers to “Therefore, we aggregated data from  adjacent sites wi
 Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
 Please, clarify that in the text also.
 
-**RE:** _Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it in the text._
+**RE:** _Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it to the text. It reads: "This null model alters the species labels and the interlayer structure, but it preserves the intralayer structure. This is because the species that are swapped retain the interactions of the species they replace in the network."_ #Line ^2
 
 
 
