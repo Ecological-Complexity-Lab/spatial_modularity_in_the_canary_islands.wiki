@@ -64,6 +64,10 @@ Please, clarify that in the text also.
 
 
 ---
+Line 219-220: Is that how the p-values of the null models were calculated? It is not clear in the text.
+
+RE: RE RREMOVED THIS.
+
 
 Line 224-245: This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
 
