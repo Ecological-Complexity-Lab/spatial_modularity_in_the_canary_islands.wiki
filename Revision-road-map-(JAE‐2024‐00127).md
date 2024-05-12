@@ -104,6 +104,14 @@ Fig. 3:This is very confusing. What panels? Is the empirical model a type of Nul
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
 
+Your use of p-values is confusing. You need a way to differentiate the kinds of p-values you have.
+
+I suggest you put the true p-value within four decimal places.
+
+Since you calculated different kinds of p-values, it is unclear which one is this. Please clarify this.
+
+You have to add the legend of all codes and abbreviations in the table's footnote to facilitate the interpretation of your results.
+
 **RE: Following your advice, we recalculated each model with standardized variables. We have included these results in this response letter for you to review.**
 
 **Although the standardized results change the numerical values of the coefficients, they do not change the overall pattern and conclusions of our analysis. In our manuscript, we have chosen to present the results with the original, non-standardized variables. We believe this approach makes it easier for readers to understand the actual impact of distance decay in structure. Below, we have included both the standardized and non-standardized results in this response to illustrate the robustness of our findings across both scales and to show that the main conclusions are consistent irrespective of the approach used.**
