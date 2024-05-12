@@ -83,9 +83,9 @@ You do not need to present a p-value for the null model. Only the p-value of the
 
 I strongly suggest eliminating all the hypothesis testing of distance over the shuffled data. If there is something crucial to be shown in that regard, you need to do it separately from the comparison between the observed and the null model.
 
-Line 261-262: What is the meaning of this comparison...
-You should only be asking the question: "Is the slope parameter observed significantly different from the null model?"
-All the additional hypothesis testing just adds confusion.
+Line 252: Your use of p-values is confusing. You need a way to differentiate the kinds of p-values you have.
+
+Line 261-262: What is the meaning of this comparison... You should only be asking the question: "Is the slope parameter observed significantly different from the null model?" All the additional hypothesis testing just adds confusion.
 
 Line 266-269: So, you made a bunch of hypothesis testing to ignore these results and draw a conclusion based on the slope difference to which you do not present a p-value? This goes to show that the only result that matters for your study is the difference in the slope from the empirical data to the null models. You should test these hypotheses, and not the others.
 
