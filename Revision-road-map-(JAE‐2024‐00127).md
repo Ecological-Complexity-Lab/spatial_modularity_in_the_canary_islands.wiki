@@ -52,7 +52,7 @@ Line 119-120: Ok, however, a minimal description of the collection sites, such a
 
 **RE: Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.**
 
-Line 124-125: Refers to “Therefore, we aggregated data from  adjacent sites within an island (including the four sites in Tenerife, which were considered as two different islands (Tr.jelsgaard et al., 2013, 2015))” This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
+Line 124-125: This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
 
 **RE: Rephrase to improve clarify and add coordinates in the supplementary material.**
 
@@ -94,6 +94,10 @@ Fig. 4: The R² denotes variation, not effect size. You are showing that the dif
 **RE: As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4.**
 
 **RE: I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.**
+
+Line 250: This is not an adequate way to describe this result in the text. You should explain the pattern without mentioning the colours in the figure, then cite the figure.
+
+Line 260: Which p-value is this? The different kinds of p-values are very confusing. This result is not clear in "Fig. 4B".
 
 ---
 
