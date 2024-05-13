@@ -24,7 +24,15 @@ EXPLICAR PORQUE UNIMOS SITIOS. Y DECIR QUE PARA CHEQUEARLO TAMBIEN HICIMOS EL MI
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
 
-**RE: Check sampling effort. The reviewer makes a valid point about examining the sampling effort. Despite the low sampling effort, the clear presence of distance decay in structure suggests a strong pattern signal. An increased sampling effort is likely to further accentuate the magnitude of this distance decay because it would enable the detection of more interactions among rare species (refrence Vazquez and Nachu Chacoff), increasing the presence of local modules restricted in specific islands. This expectation is also supported by the geological differences among the Canary Islands. Their varied ages and sizes may have led to distinct coevolution and speciation processes, contributing to a high level of endemism and variations in species composition (references TrOjelsgaard et al., 2013; Ponisio et al., 2019).  We add a discussion regarding sampling effort in the lines X.**
+**RE: The reviewer makes an important point regarding the sampling effort. Despite the low sampling effort at each site, the presence of distance decay in structure suggests a robust pattern signal. Additional sampling is expected to accentuate the magnitude of this decay by detecting more interactions among rare species within islands (Vazquez and Chacoff), which might lead to a reduction in the similarity of partners across islands (i.e., weight of interlayer links) and, hence, to an increase in local-restricted modules in islands. This is further supported by the geological differences of the Canary Islands, whose different ages and sizes may have led to distinct coevolution and speciation processes. These processes contribute to a high level of endemism and variations in species composition, which are likely influencing our observed ecological patterns (Trojelsgaard et al., 2013; Ponisio et al., 2019). In addition, we incorporated a discussion on this topic in the manuscript as the reviewer suggested.**
+
+**In addition, we also built the accumulation curve of interaction to demonstrate the sampling effort was enough in each site.**
+
+**CURVAS**
+
+
+
+
 
 Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
 
