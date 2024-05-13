@@ -106,7 +106,7 @@ Fig. 3:This is very confusing. What panels? Is the empirical model a type of Nul
 
 Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
-**RE: As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4.**
+**RE: We have incorporated the analysis you previously suggested. Figure 4 shows the comparison of slopes between the empirical network and null models in the version of the manuscript.**
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
 
