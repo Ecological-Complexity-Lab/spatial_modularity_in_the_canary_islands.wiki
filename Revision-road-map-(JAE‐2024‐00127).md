@@ -102,7 +102,7 @@ Line 260: Which p-value is this? The different kinds of p-values are very confus
 
 Fig. 3:This is very confusing. What panels? Is the empirical model a type of Null Model? Why do you use the letter "M" to indicate the null models? I suggest you change the legend title to "Models", and use the letter "N" to indicate the null models, or even an acronym to help the reader's memory.
 
-**RE: Thank you for the suggestion. We changed the legend title and letters representing the null models along the manuscript in #lines [^1]**
+**RE: Thank you for the suggestion. We changed the legend title and letters representing the null models in figure 3 and along the manuscript in #lines [^1]**
 
 Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
