@@ -93,7 +93,16 @@ Fig. 4: The R² denotes variation, not effect size. You are showing that the dif
 
 **RE: As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4.**
 
-**RE: I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.**
+**RE: Thank you for the constructive comments. We have incorporated your suggestions into our manuscript. We removed all tests assessing distance decay from the shuffle data (Lines X) and opted to use the difference in slopes rather than R^2 for comparing the observed relationship between modularity and distance with the null model (Lines X). This adjustment has reduced the number of p-values reported in the manuscript to four: one from testing distance decay in the empirical data (Line x) and the others from comparing slopes between the empirical data and each null model (Line x). Additionally, we have introduced acronyms for each test before discussing their outcomes in the results section.
+
+ obtained by testing distance decay in the empirical data 
+
+ Thus, I suggest using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null model
+
+ou do not need to present a p-value for the null model.
+
+
+I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.**
 
 Line 250: This is not an adequate way to describe this result in the text. You should explain the pattern without mentioning the colours in the figure, then cite the figure.
 
