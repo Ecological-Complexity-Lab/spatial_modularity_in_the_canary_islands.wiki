@@ -24,7 +24,7 @@ EXPLICAR PORQUE UNIMOS SITIOS. Y DECIR QUE PARA CHEQUEARLO TAMBIEN HICIMOS EL MI
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
 
-**RE: The reviewer makes an important point regarding the sampling effort. Despite the low sampling effort at each site, the presence of distance decay in structure suggests a robust pattern signal. Additional sampling is expected to accentuate the magnitude of this decay by detecting more interactions among rare species within islands (Vazquez and Chacoff), which might lead to a reduction in the similarity of partners across islands (i.e., weight of interlayer links) and, hence, to an increase in local-restricted modules in islands. This is further supported by the geological differences of the Canary Islands, whose different ages and sizes may have led to distinct coevolution and speciation processes. These processes contribute to a high level of endemism and variations in species composition, which are likely influencing our observed ecological patterns (Trojelsgaard et al., 2013; Ponisio et al., 2019). In addition, we incorporated a discussion on this topic in the manuscript as the reviewer suggested.**
+**RE: The reviewer makes an important point regarding the sampling effort. Despite the low sampling effort at each site, the presence of distance decay in structure suggests a robust pattern signal. Additional sampling is expected to accentuate the magnitude of this decay by detecting more interactions among rare species within islands (Vazquez and Chacoff), which might lead to a reduction in the similarity of partners across islands (i.e., weight of interlayer links) and, hence, to an increase in local-restricted modules in islands. This is further supported by the geological differences of the Canary Islands, whose different ages and sizes may have led to distinct coevolution and speciation processes (Trojelsgaard et al., 2013; Dormann et al., 2017; Ponisio et al., 2019). These processes contribute to a high level of endemism and variations in species composition, which are likely influencing our observed ecological patterns (Trojelsgaard et al., 2013; Ponisio et al., 2019). We incorporated a discussion on this topic in the manuscript as the reviewer suggested.**
 
 **In addition, we also built the accumulation curve of interaction to demonstrate the sampling effort was enough in each site.**
 
@@ -142,3 +142,14 @@ You have to add the legend of all codes and abbreviations in the table's footnot
 
 **Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed some analysis, which led to the removal of Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers. In addition, we put the p-value within four decimal places along the manuscript as you suggested (Li e^3)**
 
+
+
+
+
+# References
+
+Dormann, C.F., Fründ, J. & Martin Schaefer, H. (2017) Identifying causes of patterns in eco logical networks: Opportunities and limitations. Annual review of ecology 
+
+Ponisio, L.C., Valdovinos, F.S., Allhoff, K.T., Gaiarsa, M.P., Barner, A., Guimarães, P.R., Hembry, D.H., Morrison, B. & Gillespie, R. (2019) A network perspective for community assembly. Frontiers in Ecology and Evolution 
+
+Trøjelsgaard, K., Báez, M., Espadaler, X., Nogales, M., Oromí, P., Roche, F.L. & Olesen, J.M. (2013) Island biogeography of mutualistic interaction networks. J. Biogeogr. 40, 2020–2031.
