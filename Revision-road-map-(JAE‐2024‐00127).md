@@ -65,8 +65,6 @@ Please, clarify that in the text also.
 
 ---
 
-Line 219-220: Is that how the p-values of the null models were calculated? It is not clear in the text.
-
 Line 224-245: This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
 
 This is a convoluted way to test and present the results, and I encourage you to review this and find a way to simplify the reasoning.
@@ -90,9 +88,11 @@ Line 266-269: So, you made a bunch of hypothesis testing to ignore these results
 
 **RE: Thank you for the constructive comments. We have incorporated your suggestions into our manuscript. We removed all tests assessing distance decay from the shuffle data and opted to use the difference in slopes rather than R² for comparing the observed relationship between modularity and distance with the null model (#lines ^5). These modifications led to changes in the methods and results section. Specifically, the number of p-values reported in the manuscript has been reduced to six: one from testing distance decay in the empirical data (#line ^6) and the others from comparing slopes between the empirical data and each null model (#lines ^7). Additionally, we introduced acronyms for each test before describing its outcome in the results section. We believe these changes have made the manuscript easier to read.**
 
+---
 
+Line 219-220: Is that how the p-values of the null models were calculated? It is not clear in the text.
 
-I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.**
+**RE: The sentence you referenced details how we calculated the mean of slope values across simulated networks. In the revised version of the manuscript, we have removed this parameter along with the models that tested distance decay from shuffled networks.**
 
 Line 250: This is not an adequate way to describe this result in the text. You should explain the pattern without mentioning the colours in the figure, then cite the figure.
 
