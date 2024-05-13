@@ -96,7 +96,12 @@ I think we can answer all these comments by doing what the reviewer suggested. I
 
 Line 250: This is not an adequate way to describe this result in the text. You should explain the pattern without mentioning the colours in the figure, then cite the figure.
 
+**RE: We rewrote the results and now we described the patterns without mentioning the colors in the figure. (#Line ^8)**
+
 Line 260: Which p-value is this? The different kinds of p-values are very confusing. This result is not clear in "Fig. 4B".
+
+**RE: The p-value refers to the MRM (Multiple Regression on Matrices) model we used to test for distance decay in the null model. As previously explained in the letter, we have removed this analysis from the manuscript.**
+
 
 ---
 
