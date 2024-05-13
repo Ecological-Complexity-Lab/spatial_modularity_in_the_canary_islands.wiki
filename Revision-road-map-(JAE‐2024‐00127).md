@@ -64,10 +64,8 @@ Please, clarify that in the text also.
 
 
 ---
+
 Line 219-220: Is that how the p-values of the null models were calculated? It is not clear in the text.
-
-RE: RE RREMOVED THIS.
-
 
 Line 224-245: This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
 
@@ -89,17 +87,9 @@ Line 261-262: What is the meaning of this comparison... You should only be askin
 
 Line 266-269: So, you made a bunch of hypothesis testing to ignore these results and draw a conclusion based on the slope difference to which you do not present a p-value? This goes to show that the only result that matters for your study is the difference in the slope from the empirical data to the null models. You should test these hypotheses, and not the others.
 
-Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
-**RE: As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4.**
+**RE: Thank you for the constructive comments. We have incorporated your suggestions into our manuscript. We removed all tests assessing distance decay from the shuffle data (Lines X) and opted to use the difference in slopes rather than R^2 for comparing the observed relationship between modularity and distance with the null model (Lines X). These modifications led to changes in the methods and results section. Specifically, it has reduced the number of p-values reported in the manuscript to four: one from testing distance decay in the empirical data (Line x) and the others from comparing slopes between the empirical data and each null model (Line x). Additionally, we have introduced acronyms for each test before describing its outcome in the results section. We believe the changes made the manuscript easy to read.**
 
-**RE: Thank you for the constructive comments. We have incorporated your suggestions into our manuscript. We removed all tests assessing distance decay from the shuffle data (Lines X) and opted to use the difference in slopes rather than R^2 for comparing the observed relationship between modularity and distance with the null model (Lines X). This adjustment has reduced the number of p-values reported in the manuscript to four: one from testing distance decay in the empirical data (Line x) and the others from comparing slopes between the empirical data and each null model (Line x). Additionally, we have introduced acronyms for each test before discussing their outcomes in the results section.
-
- obtained by testing distance decay in the empirical data 
-
- Thus, I suggest using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null model
-
-ou do not need to present a p-value for the null model.
 
 
 I think we can answer all these comments by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.**
@@ -114,6 +104,9 @@ Fig. 3:This is very confusing. What panels? Is the empirical model a type of Nul
 
 **RE: Thank you for the suggestion. We changed the legend title and letters representing the null models along the manuscript in #lines [^1]**
 
+Fig. 4: The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+
+**RE: As the reviewer suggested, we now compared the slope between each null model and the empirical network in the Figure 4.**
 
 Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
 
