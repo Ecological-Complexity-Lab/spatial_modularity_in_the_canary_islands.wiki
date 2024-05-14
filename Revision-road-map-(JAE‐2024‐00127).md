@@ -12,7 +12,16 @@ However, my primary concern lies in the suitability of the island system chosen 
 
 Sites with significant differences among them can obscure important patterns. Therefore, combining data on pollinator visits from various sites, such as those in Tenerife island, may yield different results compared to analyses without data pooling. This aspect warrants analysis and discussion in the paper (the order was changed to answer both comments together).
 
-**RE:** _Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands (and also choose a mainland site):_
+**RE:** PIPELINE
+
+1) Thank you and Support his logic.
+2) Differenences between the original and our paper: Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island  (but not islands, as we said!). Includes sites in within an island and also a mainland.
+3) State our goal and why we chose our system (testing insular effects and not connectivity within islands).
+4) Pooling sites within islands allow: 1) to reduce the 
+
+
+
+ _Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands (and also choose a mainland site):_
 
 _1) Sites within islands are more similar (suffered similar processes) --> increase the pattern of distance decay_
 
