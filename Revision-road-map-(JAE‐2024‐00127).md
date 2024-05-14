@@ -12,7 +12,7 @@ However, my primary concern lies in the suitability of the island system chosen 
 
 Sites with significant differences among them can obscure important patterns. Therefore, combining data on pollinator visits from various sites, such as those in Tenerife island, may yield different results compared to analyses without data pooling. This aspect warrants analysis and discussion in the paper (the order was changed to answer both comments together).
 
-**RE:** _Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands:_
+**RE:** _Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands (and also choose a mainland site):_
 
 _1) Sites within islands are more similar (suffered similar processes) --> increase the pattern of distance decay_
 
@@ -60,6 +60,36 @@ Comments in the file:
 Line 119-120: Ok, however, a minimal description of the collection sites, such as the vegetation that was sampled, the size and conformation of sampling sites,  the equipment used for sampling, how many collectors and if there were more than one how the ability difference among them was balanced.
 
 **RE: Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.**
+
+PONER MAS INFO Y DESCRIBIR. DESPUES HABLAR DEL ESFUERZO DE MUESTREO A NIVEL DE SITIO Y CITAR EL PLOT DEL PAPER ORIGINAL CON CHAO ESTIMATION.
+
+Distances between islands ranged from 72 to 455 kilometers. Pollinator-plant interactions were recorded at two sites in each island (50 to 500 meters apart), except for Tenerife, which was examined at four sites. Sites were selected according to the presence of a large population of the shrub Euphorbia balsamifera and they shared several perennial plants (e.g., Launaea arborescens, Fagonia albiflora, Kleinia neriifolia, Periploca laevigata, Rubia fruticosa, among others), indicating that the plant communities were taxonomically and structurally similar among locations (Reference T2013)CHECK CON 2O15. Each site was sampled twice between January and March in 2010 and at each visit, pollinator-plant interactions were recorded by conducting four 15 min censuses per every flowering perennial plant species. Surveyed plant individuals were randomly selected and the sampling effort varied between plant species according to their phenology (from one to two hours).
+
+
+. During the census, the identity and frequency of flower visitors touching the reproductive parts of the flower were recorded and considered pollinators. Specimens that could not be identified in the field were collected and identified in the laboratory. 
+
+ABUNDANCE.
+
+If a plant only flowered during one of the two visits, it was surveyed for 1 hour whereas if it flowered at both visits it was surveyed for a total of 2 hours
+Each plant species was observed in 15-minute intervals but the number of observation quarters dedicated to each plant species varied due to their phenology, because some plant species were only in flower during our first or second visit while others flowered during both
+
+In total, X HOURS (REMOVING THE MAINLAND). EXPLAIN SAMPLING EFFRORT WAS ENOUGH, WIEH THE CHAOS ESTIMATION.
+
+
+
+The surveyed individuals were selected ran-
+domly, although if flower number per plant varied strongly we chose only from the most flower-rich individuals. If a plant only flowered during one of the two visits, it was surveyed for 1 hour whereas if it flowered at both visits it was surveyed for a total of 2 hours. Likewise, plant species might be present in one or both replicates at a locality. In total, 42 observation days, totalling 295 hours of observation were spent collecting flower visitation data.
+
+
+For abundant plant species,
+randomly selected individuals were chosen within the site for each census. During observation, the identity and frequency of flower visitors touching the reproductive parts of the plants were registered and all were operationally defined as pollinators. Approximately 1300 specimens were collected and later iden- tified by specialists (see Acknowledgements
+
+
+
+
+
+
+
 
 Line 124-125: This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
 
