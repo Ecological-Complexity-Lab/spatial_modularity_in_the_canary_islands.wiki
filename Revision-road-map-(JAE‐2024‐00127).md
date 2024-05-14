@@ -63,9 +63,7 @@ Line 119-120: Ok, however, a minimal description of the collection sites, such a
 
 Line 124-125: This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
 
-**RE: We meant that the four sampling sites in Tenerife were aggregated as one island. We rewrote the sentence to improve clarity. Now it states: _"Therefore, we aggregated data from adjacent sites within an island by creating island-level networks that are the union of site-level interactions"_. #Line^9. In addition, we added the coordinates of the sampling sites and the aggregation in Table SX in the supplementary material.**
-
-and add coordinates in the supplementary material.**
+**RE: We meant that the four sampling sites in Tenerife were aggregated as one island. We rewrote the sentence to improve clarity. Now it states: _"Therefore, we aggregated data from adjacent sites within an island by creating island-level networks that are the union of site-level interactions"_. #Line^9. In addition, we added the coordinates of the sampling sites in Table S1 in the supplementary material. The coordinates of the aggregation are in the manuscript (#Lines ^10)**
 
 Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
 Please, clarify that in the text also.
