@@ -31,6 +31,7 @@ Additionally, the sampling effort for the pollination networks used in the study
 **CURVAS**
 
 
+Although accumulation curves for pollinator species suggest that the asymptotic richness was not reached for any of our networks, they display quite similar shapes, suggesting that we reached the same level of species accumulation in all networks during our census (see Appendix S2).
 
 
 
@@ -59,36 +60,7 @@ Comments in the file:
 
 Line 119-120: Ok, however, a minimal description of the collection sites, such as the vegetation that was sampled, the size and conformation of sampling sites,  the equipment used for sampling, how many collectors and if there were more than one how the ability difference among them was balanced.
 
-**RE: Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.**
-
-PONER MAS INFO Y DESCRIBIR. DESPUES HABLAR DEL ESFUERZO DE MUESTREO A NIVEL DE SITIO Y CITAR EL PLOT DEL PAPER ORIGINAL CON CHAO ESTIMATION.
-
-Distances between islands ranged from 72 to 455 kilometers. Pollinator-plant interactions were recorded at two sites in each island (50 to 500 meters apart), except for Tenerife, which was examined at four sites. Sites were selected according to the presence of a large population of the shrub Euphorbia balsamifera and they shared several perennial plants (e.g., Launaea arborescens, Fagonia albiflora, Kleinia neriifolia, Periploca laevigata, Rubia fruticosa, among others), indicating that the plant communities were taxonomically and structurally similar among locations (Reference T2013)CHECK CON 2O15. Each site was sampled twice between January and March in 2010 and at each visit, pollinator-plant interactions were recorded by conducting four 15 min censuses per every flowering perennial plant species. Surveyed plant individuals were randomly selected and the sampling effort varied between plant species according to their phenology (from one to two hours).
-
-
-. During the census, the identity and frequency of flower visitors touching the reproductive parts of the flower were recorded and considered pollinators. Specimens that could not be identified in the field were collected and identified in the laboratory. 
-
-ABUNDANCE.
-
-If a plant only flowered during one of the two visits, it was surveyed for 1 hour whereas if it flowered at both visits it was surveyed for a total of 2 hours
-Each plant species was observed in 15-minute intervals but the number of observation quarters dedicated to each plant species varied due to their phenology, because some plant species were only in flower during our first or second visit while others flowered during both
-
-In total, X HOURS (REMOVING THE MAINLAND). EXPLAIN SAMPLING EFFRORT WAS ENOUGH, WIEH THE CHAOS ESTIMATION.
-
-
-
-The surveyed individuals were selected ran-
-domly, although if flower number per plant varied strongly we chose only from the most flower-rich individuals. If a plant only flowered during one of the two visits, it was surveyed for 1 hour whereas if it flowered at both visits it was surveyed for a total of 2 hours. Likewise, plant species might be present in one or both replicates at a locality. In total, 42 observation days, totalling 295 hours of observation were spent collecting flower visitation data.
-
-
-For abundant plant species,
-randomly selected individuals were chosen within the site for each census. During observation, the identity and frequency of flower visitors touching the reproductive parts of the plants were registered and all were operationally defined as pollinators. Approximately 1300 specimens were collected and later iden- tified by specialists (see Acknowledgements
-
-
-
-
-
-
+**RE: Following your suggestion, we included detailed information on the sites and sampling methods. We rewrote the paragraph and now it states: _"The data were collected in five major volcanic-origin islands in the Atlantic Ocean (Canary Islands, Fig. 2): El Hierro (27.804N, 17.895W), La Gomera (28.039N, 17.226W), Fuerteventura (28.564N, 13.891W), Gran Canaria (27.904N, 15.433W), and Tenerife (28.353N, 16.912W). Distances between islands ranged from 72 to 455 kilometers. In each island, pollinator-plant interactions were recorded at two sites (50 to 500 meters apart), except in Tenerife, where four sites were examined (Table S1). Sites were selected based on the presence of a large population of the shrub Euphorbia balsamifera. Additionally, these sites shared several perennial plants, such as Launaea arborescens, Fagonia albiflora, Kleinia neriifolia, Periploca laevigata, and Rubia fruticosa (Trøjelsgaard et al., 2013; Trøjelsgaard et al., 2015). The sites covered an area of 5,686 ± 930 m² (average ± sd), designed to include most of the plant species in the region. Each site was sampled twice between January and March in 2010. During each visit, 15-minute censuses were conducted for every flowering perennial species present. Plant individuals were randomly selected for survey, and sampling effort varied depending on whether species flowered once (four censuses) or during both visits (eight censuses). In total, 270 observation hours were performed. sites were equally sampled according to the accumulation curves and Chao2 estimates (see Trøjelsgaard et al.,2013 for more details)."_ (#Line^11)**
 
 
 Line 124-125: This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
@@ -185,3 +157,5 @@ Dormann, C.F., Fründ, J. & Martin Schaefer, H. (2017). Identifying causes of pa
 Ponisio, L.C., Valdovinos, F.S., Allhoff, K.T., Gaiarsa, M.P., Barner, A., Guimarães, P.R., Hembry, D.H., Morrison, B. & Gillespie, R. (2019). A network perspective for community assembly.  Frontiers in Ecology and Evolution, 7, 103.
 
 Trøjelsgaard, K., Báez, M., Espadaler, X., Nogales, M., Oromí, P., Roche, F.L. & Olesen, J.M. (2013). Island biogeography of mutualistic interaction networks. J. Biogeogr. 40, 2020–2031.
+
+Trøjelsgaard, K., Jordano, P., Carstensen, D. W., & Olesen, J. M. (2015). Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. Proceedings of the Royal Society B: Biological Sciences, 282, 20142925.
