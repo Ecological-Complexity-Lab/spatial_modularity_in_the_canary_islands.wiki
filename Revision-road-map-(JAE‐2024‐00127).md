@@ -40,15 +40,6 @@ Additionally, the sampling effort for the pollination networks used in the study
 
 **Despite the sampling effort was not enough to reach the plateau at each site, the presence of distance decay in structure suggests a robust pattern signal. Additional sampling is expected to accentuate the magnitude of this decay by detecting more interactions among rare species within islands (Chacoff et al., 2012), which might lead to a reduction in the similarity of partners across islands (i.e., weight of interlayer links) and, hence, to an increase in local-restricted modules in islands. This is further supported by the geological differences of the Canary Islands, whose different ages and sizes may have led to distinct coevolution and speciation processes (Trøjelsgaard et al., 2013). These processes contribute to a high level of endemism and variations in species composition (Trøjelsgaard et al., 2013; Dormann et al., 2017; Ponisio et al., 2019), which are likely influencing our observed ecological patterns. We have included information about the sampling effort in the methods section (#Line^12) and incorporated a discussion on this topic in the manuscript as the reviewer suggested (#Line^13).**
 
-
-
-**CURVAS**
-
-
-Although accumulation curves for pollinator species suggest that the asymptotic richness was not reached for any of our networks, they display quite similar shapes, suggesting that we reached the same level of species accumulation in all networks during our census (see Appendix S2).
-
-
-
 Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
 
 **RE: The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring.** 
