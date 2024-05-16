@@ -46,7 +46,7 @@ Regarding the formula used to calculate interlayer link weights, the classic for
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group. Pollinators are still the main driving force behind the pattern. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. Despite this pattern could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015), as we explained in the previous comment, before
+**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group. Pollinators are still the main driving force behind the pattern. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. Despite this pattern could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015), they just accounted for insect pollinator species, while bird and lizard pollination has been recorded in this island (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018).
 
 CHECK IF PLANTS AND WELL-REPRESENTED OR SEARCH FOR THE RAITO BETWEEN NUMBER OF PLANTS AND POLLINATORS. ALSO EXPLAIN THIS EFFECT WILLBE MORE PRONOUNCED IF WE INCREASE THE SAMPLINMG EFFORT.
 
@@ -167,7 +167,11 @@ Dormann, C.F., Fründ, J. & Martin Schaefer, H. (2017). Identifying causes of pa
 
 Olesen, J.M., Bascompte, J., Dupont, Y.L., Elberling, H., Ras- mussen, C. & Jordano, P. (2011) Missing and forbidden links in mutualistic networks. Proceedings of the Royal Soci- ety B: Biological Sciences, 278, 725–732.
 
+Ollerton, J., Cranmer, L., Stelzer, R., Sullivan, S., & Chittka, L. (2008). Bird pollination of Canary Island endemic plants. Nature Precedings, 1-1.
+
 Ponisio, L.C., Valdovinos, F.S., Allhoff, K.T., Gaiarsa, M.P., Barner, A., Guimarães, P.R., Hembry, D.H., Morrison, B. & Gillespie, R. (2019). A network perspective for community assembly.  Frontiers in Ecology and Evolution, 7, 103.
+
+Rodriguez-Rodriguez, M. C., Jordano, P., & Valido, A. (2013). Quantity and quality components of effectiveness in insular pollinator assemblages. Oecologia, 173, 179-190.
 
 Trøjelsgaard, K., Báez, M., Espadaler, X., Nogales, M., Oromí, P., Roche, F.L. & Olesen, J.M. (2013). Island biogeography of mutualistic interaction networks. J. Biogeogr. 40, 2020–2031.
 
