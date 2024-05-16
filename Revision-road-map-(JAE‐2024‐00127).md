@@ -48,17 +48,9 @@ You found that the effect of species turnover on structure similarity depended o
 
 **RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group. Pollinators are still the main driving force behind the pattern. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. Despite this pattern could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015), as we explained in the previous comment, before
 
-SAMPLING EFFORT.
+CHECK IF PLANTS AND WELL-REPRESENTED OR SEARCH FOR THE RAITO BETWEEN NUMBER OF PLANTS AND POLLINATORS. ALSO EXPLAIN THIS EFFECT WILLBE MORE PRONOUNCED IF WE INCREASE THE SAMPLINMG EFFORT.
 
 
- are represented across islands sharing the double of partnes are represented across islands
-
-as the main driving force behind the distance decay in modularity structure
-However, we found that the magnitude of species turnover's effect on structure similarity depended on the trophic group
-
-the man**
-
-194 (63\%) and 114 (37\%) of interlayer links involved pollinator and plant species, respectively (Fig. S2). Interlayer link weights were, on average, higher for pollinator ($0.37±\pm0.26$; mean $\pm$ SD) than for plant species ($0.15\pm0.09$), which indicates that pollinators tend to share more partners between islands (Fig. S2).
 
 Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
