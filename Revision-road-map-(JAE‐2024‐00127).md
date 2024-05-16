@@ -33,7 +33,7 @@ EXPLICAR PORQUE UNIMOS SITIOS. Y DECIR QUE PARA CHEQUEARLO TAMBIEN HICIMOS EL MI
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
 
-**RE: The reviewer makes an important point regarding the sampling effort. In the original paper, the authors constructed accumulation curves of pollinator species and estimated the sampling completeness using Chao2 estimator to assess the effort at each site (Trøjelsgaard et al., 2013). Although the curves did not reach a plateau, they exhibited similar shapes and levels across sites, indicating that the pollination networks were equally sampled (Fig. 2). This observation aligns with findings from Chacoff et al. (2012), who reported detecting less than 80% of pollinator species even after four years of intensive sampling. Furthermore, Trøjelsgaard et al. (2013) demonstrated that sampling incompleteness did not vary with island characteristics.**
+**RE: The reviewer makes an important point regarding the sampling effort. In the original paper, the authors constructed accumulation curves of pollinator species and estimated the sampling completeness using Chao2 estimator to assess the effort at each site (Trøjelsgaard et al., 2013). Although the curves did not reach a plateau, they exhibited similar shapes and levels across sites, indicating that the pollination networks were equally sampled (Fig. 2). Equal sampling effort is essential for cross-community comparison studies, which is a key objective of our research (Olesen et al., 2011). This observation aligns with findings from Chacoff et al. (2012), who reported detecting less than 80% of pollinator species even after four years of intensive sampling. Furthermore, Trøjelsgaard et al. (2013) demonstrated that sampling incompleteness did not vary with island characteristics.**
 
 ![image](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/assets/87443797/dfc55671-e703-4700-90e7-b69b555b406b)
 ##### Figure 2 (extracted from Trøjelsgaard et al., 2013). Accumulation curves visualizing the expected number of species with increasing sampling for the different replicates sampled across the Canary Islands. Observation quarters represent 15-minute observation periods devoted to a specific plant species. In this manuscript, we have excluded the sites from the mainland (Western Sahara Plot 1 and Western Sahara Plot 2) to align with our research objectives.
@@ -46,12 +46,19 @@ Regarding the formula used to calculate interlayer link weights, the classic for
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity depended on the trophic group. Pollinators are still the main driving force behind the pattern.
+**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group. Pollinators are still the main driving force behind the pattern. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. Despite this pattern could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015), as we explained in the previous comment, before
+
+SAMPLING EFFORT.
+
+
+ are represented across islands sharing the double of partnes are represented across islands
 
 as the main driving force behind the distance decay in modularity structure
 However, we found that the magnitude of species turnover's effect on structure similarity depended on the trophic group
 
 the man**
+
+194 (63\%) and 114 (37\%) of interlayer links involved pollinator and plant species, respectively (Fig. S2). Interlayer link weights were, on average, higher for pollinator ($0.37±\pm0.26$; mean $\pm$ SD) than for plant species ($0.15\pm0.09$), which indicates that pollinators tend to share more partners between islands (Fig. S2).
 
 Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
@@ -165,6 +172,8 @@ Chacoff, N.P., Vázquez, D.P., Lomáscolo, S.B., Stevani, E.L., Dorado, J., & Pa
 Dorado, J., Vázquez, D.P., Stevani, E.L., & Chacoff, N.P. (2011). Rareness and specialization in plant–pollinator networks. Ecology, 92, 19-25.
 
 Dormann, C.F., Fründ, J. & Martin Schaefer, H. (2017). Identifying causes of patterns in ecological networks: Opportunities and limitations. Annual Review of Ecology, Evolution, and Systematics, 48, 559-584. 
+
+Olesen, J.M., Bascompte, J., Dupont, Y.L., Elberling, H., Ras- mussen, C. & Jordano, P. (2011) Missing and forbidden links in mutualistic networks. Proceedings of the Royal Soci- ety B: Biological Sciences, 278, 725–732.
 
 Ponisio, L.C., Valdovinos, F.S., Allhoff, K.T., Gaiarsa, M.P., Barner, A., Guimarães, P.R., Hembry, D.H., Morrison, B. & Gillespie, R. (2019). A network perspective for community assembly.  Frontiers in Ecology and Evolution, 7, 103.
 
