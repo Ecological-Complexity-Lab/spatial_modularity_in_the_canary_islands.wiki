@@ -46,7 +46,12 @@ Regarding the formula used to calculate interlayer link weights, the classic for
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE: He/She is right. We should clarify this in the text.**
+**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity depended on the trophic group. Pollinators are still the main driving force behind the pattern.
+
+as the main driving force behind the distance decay in modularity structure
+However, we found that the magnitude of species turnover's effect on structure similarity depended on the trophic group
+
+the man**
 
 Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
