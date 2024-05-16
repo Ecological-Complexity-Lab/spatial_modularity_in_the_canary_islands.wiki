@@ -46,11 +46,16 @@ Regarding the formula used to calculate interlayer link weights, the classic for
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group. Pollinators are still the main driving force behind the pattern. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. Despite this pattern could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015), they just accounted for insect pollinator species, while bird and lizard pollination has been recorded in this island (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018).
+**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group, being pollinators the main driving force behind the pattern. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result, despite it could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015).TRY TO JUSTIFY THIS A LITTLE BIT MORE. 
+
+because...
+
+1) they just accounted for insect pollinator species, while bird and lizard pollination has been recorded in this island (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018). 2) Sampling effort
 
 CHECK IF PLANTS AND WELL-REPRESENTED OR SEARCH FOR THE RAITO BETWEEN NUMBER OF PLANTS AND POLLINATORS. ALSO EXPLAIN THIS EFFECT WILLBE MORE PRONOUNCED IF WE INCREASE THE SAMPLINMG EFFORT.
 
 
+AGREGAR AL MANUSCRITO.
 
 Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
