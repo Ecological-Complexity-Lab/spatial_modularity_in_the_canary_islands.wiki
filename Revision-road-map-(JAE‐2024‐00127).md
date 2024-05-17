@@ -50,22 +50,8 @@ You found that the effect of species turnover on structure similarity depended o
 
 **We recognize that this pattern may result from the selection of sites based on plant criteria, the plant-focused data collection protocol, and primarily the difference in diversity between pollinator and plant trophic groups (Trøjelsgaard et al., 2013 and 2015). For example, the selection of sites based on floral composition may partially account for the higher pollinator-driven turnover. However, since the same selection procedure was used for all sites, the relative difference in turnover should remain unbiased.**
 
-**Additionally, the higher number of pollinator species compared to plant species is a significant factor. Previous studies have recorded a high pollinator/plant ratio in both continental and island systems. Specifically, the number of pollinator species can be three to four times higher than that of plant species on oceanic islands (Traveset et al., 2015), strongly suggesting this is the mechanism behind the observed pattern. Furthermore, we have considered only insect pollinators in the present work; however, pollination by birds and lizards has also been recorded in the Canary Islands (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018). Including these trophic groups in the analysis is expected to magnify the pattern we found.**
+**Additionally, the higher number of pollinator species compared to plant species is a significant factor. Previous studies have recorded a high pollinator/plant ratio in pollination networks for both continental and island systems. Specifically, the number of pollinator species can be three to four times higher than that of plant species on oceanic islands (Traveset et al., 2015), strongly suggesting this is the mechanism behind the observed pattern. Furthermore, we have considered only insect pollinators in the present work; however, pollination by birds and lizards has also been recorded in the Canary Islands (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018). Including these trophic groups in the analysis is expected to magnify the pattern we found. We have incorporated this consideration into the revised manuscript to reflect its potential impact on our findings. (#Lines^14)**
 
-
-
- the higher number of pollinator species compared to plant species might strongly influence this result.
-
-The selection of sites based on floral composition could partly explain the higher pollinator-driven turnover, but since the same selection procedure was applied to all sites, the relative difference in turnover should not be biased.
-
-because...
-
-1) they just accounted for insect pollinator species, while bird and lizard pollination has been recorded in this island (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018). 2) Sampling effort
-
-CHECK IF PLANTS AND WELL-REPRESENTED OR SEARCH FOR THE RAITO BETWEEN NUMBER OF PLANTS AND POLLINATORS. ALSO EXPLAIN THIS EFFECT WILLBE MORE PRONOUNCED IF WE INCREASE THE SAMPLINMG EFFORT.
-
-
-AGREGAR AL MANUSCRITO.
 
 Figure 2 is confusing, and it references another figure without providing a corresponding number in the legend.
 
