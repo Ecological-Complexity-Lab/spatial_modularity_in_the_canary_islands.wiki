@@ -27,6 +27,8 @@ _1) Sites within islands are more similar (suffered similar processes) --> incre
 
 _2) Mixed effects: by considering sites within islands, they have mixed effects between distance and connectivity (e.g., fragmentation between sites within islands)._
 
+![Modules_DD_sites](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/assets/87443797/504552ee-19e1-40b1-80bd-e999cf5df04e)
+
 
 EXPLICAR PORQUE UNIMOS SITIOS. Y DECIR QUE PARA CHEQUEARLO TAMBIEN HICIMOS EL MISMO ANALISIS A NIVEL SITIO. ACA VA DECIR QUE CORRIMOS EL MISMO MODELO PARA SITIO, Y EL PATRON ES MAS FUERTE (SLOPE = -0.0010 Y P value= 0.0010)
  
