@@ -174,6 +174,8 @@ Ponisio, L.C., Valdovinos, F.S., Allhoff, K.T., Gaiarsa, M.P., Barner, A., Guima
 
 Rodriguez-Rodriguez, M. C., Jordano, P., & Valido, A. (2013). Quantity and quality components of effectiveness in insular pollinator assemblages. Oecologia, 173, 179-190.
 
+Traveset, A., Tur, C., Trøjelsgaard, K., Heleno, R., Castro‐Urgal, R., & Olesen, J.M. (2016). Global patterns of mainland and insular pollination networks. Global Ecology and Biogeography, 25, 880-890.
+
 Trøjelsgaard, K., Báez, M., Espadaler, X., Nogales, M., Oromí, P., Roche, F.L. & Olesen, J.M. (2013). Island biogeography of mutualistic interaction networks. J. Biogeogr. 40, 2020–2031.
 
 Trøjelsgaard, K., Jordano, P., Carstensen, D. W., & Olesen, J. M. (2015). Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. Proceedings of the Royal Society B: Biological Sciences, 282, 20142925.
