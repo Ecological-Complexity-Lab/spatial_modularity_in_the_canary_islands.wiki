@@ -46,7 +46,17 @@ Regarding the formula used to calculate interlayer link weights, the classic for
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
-**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group, being pollinators the main driving force behind the pattern. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and have, on average, twice as many partners as plants. We acknowledge that the higher number of pollinator species compared to plant species might strongly influence this result, despite it could also be affected by the site selection criteria and plant-centered protocol performed in the data collection (Trøjelsgaard et al., 2013 and 2015).TRY TO JUSTIFY THIS A LITTLE BIT MORE. 
+**RE: We reanalyze the data to include suggestions from reviewer 2 and the new results show that both, plants and pollinators, drive the pattern of distant decay. However, the magnitude of species turnover's effect on structure similarity still varies according to the trophic group, being pollinators the main driving force behind the pattern. This is supported by the greater number and weight of interlayer links for pollinator species compared to plants, indicating that pollinators are more widely shared across islands and share, on average, twice as many partners as plants.**
+
+**We recognize that this pattern may result from the selection of sites based on plant criteria, the plant-focused data collection protocol, and primarily the difference in diversity between pollinator and plant trophic groups (Trøjelsgaard et al., 2013 and 2015). For example, the selection of sites based on floral composition may partially account for the higher pollinator-driven turnover. However, since the same selection procedure was used for all sites, the relative difference in turnover should remain unbiased.**
+
+**Additionally, the higher number of pollinator species compared to plant species is a significant factor. Previous studies have recorded a high pollinator-to-plant ratio in both continental and island systems. Specifically, the number of pollinator species can be three to four times higher than that of plant species on oceanic islands (Traveset et al., 2015), strongly suggesting this is the mechanism behind the observed pattern. In addition, we have considered just insect pollinators in the present work; however, pollination by birds and lizards has also been recorded in the Canary Islands (Rodriguez-Rodriguez et al., 2013; Ollerton et al., 2018). Including these tropic groups in the analysis is expected to increase the magnify the pattern we found.**
+
+
+
+ the higher number of pollinator species compared to plant species might strongly influence this result.
+
+The selection of sites based on floral composition could partly explain the higher pollinator-driven turnover, but since the same selection procedure was applied to all sites, the relative difference in turnover should not be biased.
 
 because...
 
