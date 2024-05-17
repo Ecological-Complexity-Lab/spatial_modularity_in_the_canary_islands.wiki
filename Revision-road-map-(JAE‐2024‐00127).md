@@ -151,7 +151,7 @@ You have to add the legend of all codes and abbreviations in the table's footnot
 
 ##### Figure 3. Comparison of slopes between the empirical network and null models with and without scaling the predictor variable. Colored density plots represent the distribution of slopes values resulting from linear regressions on distance matrices, performed on shuffled networks. The slope of the empirical network is depicted with the red vertical dashed line. Each column represents a different type of null model. In (A), plants ($NM_1^P$, green), pollinators ($NM_1^A$, purple) or both species ($NM_1^{AP}$, light blue) were shuffled between islands. In (B) and (C), interactions were shuffled between islands ($NM_2$, yellow) and within each island ($NM_3$, pink), respectively. The top and bottom rows of plots show results with and without scaling the predictor variable, respectively.
 
-**Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed some analysis, which led to the removal of Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers. In addition, we put the p-value within four decimal places along the manuscript as you suggested (Li e^3)**
+**Furthermore, following your suggestion in previous comments to focus on the comparison between each null model and the empirical results, we have removed some analysis, which led to the removal of Table 2 from the manuscript. This change emphasizes the essential comparisons, making the manuscript easier for readers. In addition, we put the p-value within four decimal places along the manuscript as you suggested (Line^3).**
 
 
 
