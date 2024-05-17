@@ -29,6 +29,9 @@ _2) Mixed effects: by considering sites within islands, they have mixed effects 
 
 
 EXPLICAR PORQUE UNIMOS SITIOS. Y DECIR QUE PARA CHEQUEARLO TAMBIEN HICIMOS EL MISMO ANALISIS A NIVEL SITIO. ACA VA DECIR QUE CORRIMOS EL MISMO MODELO PARA SITIO, Y EL PATRON ES MAS FUERTE (SLOPE = -0.0010 Y P value= 0.0010)
+ 
+INCORPORAR TOOD ESOT EN LA ULTIMA PARTE DE STUDY SITE.
+
 
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
 
