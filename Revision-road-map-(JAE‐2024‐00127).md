@@ -79,7 +79,7 @@ Line 124-125: This is not clear. This sentence implies that the four sampling si
 Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
 Please, clarify that in the text also.
 
-**RE: Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it to the text. It reads: "This null model alters the species labels and the interlayer structure, but it preserves the intralayer structure. This is because the species that are swapped retain the interactions of the species they replace in the network." #Line ^2**
+**RE: Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it to the text. It reads: "_This null model alters the species labels and the interlayer structure, but it preserves the intralayer structure. This is because the species that are swapped retain the interactions of the species they replace in the network._" #Line ^2**
 
 
 
