@@ -120,9 +120,6 @@ Line 260: Which p-value is this? The different kinds of p-values are very confus
 
 **RE: The p-value refers to the MRM (Multiple Regression on Matrices) model we used to test for distance decay in the null model. As previously explained in the letter, we have removed this analysis from the manuscript.**
 
-
----
-
 Fig. 3:This is very confusing. What panels? Is the empirical model a type of Null Model? Why do you use the letter "M" to indicate the null models? I suggest you change the legend title to "Models", and use the letter "N" to indicate the null models, or even an acronym to help the reader's memory.
 
 **RE: Thank you for the suggestion. We changed the legend title and letters representing the null models in figure 3 and along the manuscript in #lines [^1]**
