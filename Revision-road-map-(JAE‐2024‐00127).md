@@ -12,33 +12,16 @@ However, my primary concern lies in the suitability of the island system chosen 
 
 Sites with significant differences among them can obscure important patterns. Therefore, combining data on pollinator visits from various sites, such as those in Tenerife island, may yield different results compared to analyses without data pooling. This aspect warrants analysis and discussion in the paper.
 
-**RE: Thank you for your comments. We agree that distance decay in species and interactions can lead to structural dissimilarity across communities due to a reduced sharing of modules. However, this hypothesis has not been tested previously, and distance decay in species and interactions between islands in this system has not been demonstrated before. Trøjelsgaard et al. (2015) found distance decay of species and interactions across communities in the Canary Islands by including sites within islands and sites on the mainland. Sites within islands have been subjected to similar coevolution, speciation processes, and environmental conditions as sites on other islands (Trøjelsgaard et al., 2013), which strongly influenced the pattern of distance decay they observed. While their method was correct for their goals, they did not specifically address distance decay between islands. We apologize for any misunderstanding and have revised the introduction to clarify this point (#Lines^16).
+**RE: Thank you for your comments. We agree that distance decay in species and interactions can lead to structural dissimilarity across communities due to a reduced sharing of modules. However, this hypothesis has not been tested previously, and distance decay in species and interactions between islands in this system has not been demonstrated before. Trøjelsgaard et al. (2015) found distance decay of species and interactions across communities in the Canary Islands by including sites within islands and sites on the mainland. Sites within islands have been subjected to more similar coevolution, speciation processes, and environmental conditions compared to those experienced by sites on other islands (Trøjelsgaard et al., 2013), which strongly influenced the pattern of distance decay they observed. While their method was correct for their goals, they did not specifically address distance decay between islands. We apologize for any misunderstanding and have revised the introduction to clarify this point (#Lines^16).**
+
+**Our work pursues to assess distance decay in structure between islands and to disentangle the mechanisms behind it. For that reason, we pooled the data across sites to create a network at the island level. We understand the concern regarding the inclusion of diverse islands in the same multilayer network, and we recognize that significant differences among sites can obscure important patterns. However, we believe that pooling the data provides a comprehensive view of the overall network dynamics, which might be missed when analyzing sites individually. We incorporated the reasoning behind pooling the data in the manuscript in the revised manuscript (#Lines^17)**
 
 
-Our work pursues to assess distance decay in structure between islands and disentangle the mechanisms behind it. For that reason, we pooled the data across sites to create a network at the island level. We understand the concern regarding the inclusion of diverse islands in the same multilayer network, and we agree that significant differences among sites can obscure important patterns. However, we believe that pooling the data provides a comprehensive view of the overall network dynamics, which might be missed when analyzing sites individually. In addition, to check if sites with significant differences among them can obscure important patterns, we tested for distance decay in structure without pooling the data (site level). We also found distance decay in the structure between sites (slope = -0.0010, p = 0.0010; Figure 1) and it was slightly stronger than distance decay between islands (slope = -0.0010) than islands (slope = -0.00088)(Figure 1). This is expected because, as we explained above, sites within the same island are closer and have similar species composition than sites of different islands.
+**Additionally, to determine if significant differences among sites could obscure important patterns, we tested for distance decay in structure without pooling the data (site level). We still found a pattern of distance decay in structure between sites (slope = -0.0010, p = 0.0010; Fig. 1) and it was slightly stronger than the distance decay between islands (slope = -0.00088). This result is expected because, as we explained earlier, sites within the same island are closer and have more similar species compositions compared to sites on different islands.**
 
-We incorporated a sentence explaining the reasoning behind pooling the data in the manuscript
-
-
-1) Thank you and Support his logic.
-2) Differenences between the original and our paper: Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island  (but not islands, as we said!). Includes sites in within an island and also a mainland.
-3) State our goal and why we chose our system (testing insular effects and not connectivity within islands).
-4) Pooling sites within islands allow: 1) to reduce the 
-
-
-
- _Trojelsgaard et al., 2015 found distance decay across communities in the Canary Island but not necessarily between islands. Explain they consider sites within Islands (and also choose a mainland site):_
-
-_1) Sites within islands are more similar (suffered similar processes) --> increase the pattern of distance decay_
-
-_2) Mixed effects: by considering sites within islands, they have mixed effects between distance and connectivity (e.g., fragmentation between sites within islands)._
 
 ![Modules_DD_sites](https://github.com/Ecological-Complexity-Lab/spatial_modularity_in_the_canary_islands/assets/87443797/504552ee-19e1-40b1-80bd-e999cf5df04e)
-
-
-EXPLICAR PORQUE UNIMOS SITIOS. Y DECIR QUE PARA CHEQUEARLO TAMBIEN HICIMOS EL MISMO ANALISIS A NIVEL SITIO. ACA VA DECIR QUE CORRIMOS EL MISMO MODELO PARA SITIO, Y EL PATRON ES MAS FUERTE (SLOPE = -0.0010 Y P value= 0.0010)
- 
-INCORPORAR TOOD ESOT EN LA ULTIMA PARTE DE STUDY SITE.
+##### Figure 1. Distance decay in structure between sites. The plots show the result of linear regression on distance matrices. The response and explanatory variables are similarity in module composition and distance between islands, respectively. Data points represent the similarity in module composition between a pair of sites at a given distance, calculated using Jaccard.
 
 
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
