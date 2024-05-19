@@ -36,7 +36,7 @@ Additionally, the sampling effort for the pollination networks used in the study
 
 Regarding the formula used to calculate interlayer link weights, the classic formula is applied. However, shouldn’t you consider that islands further apart from each other share fewer species and interactions, leading to lower similarity values?
 
-**RE: The way we calculated the interlayer links is appropriate to our question. If there is no distance decay, the interlayer links will be high, and we will get a big module across all islands. The modules similarity values are affected by the turnover of species and interactions, but here we also checked the mechanisms - species turnover and rewiring.** 
+**RE: We believe the way we calculated the weight of interlayer links is appropriate to answer our question. In the formula, we are considering the proportion of partners a species shares across islands because is key to influencing modularity similarity across islands. We did not include the parameter "distance" in the formula because we used linear regression on distance matrices (MRM) to directly test the effect of distance on module similarity between islands.**
 
 You found that the effect of species turnover on structure similarity depended on the trophic group, i.e. that pollinators were the driving force behind the distance decay. But, to what extent this is just due to the higher number of spp of pollinators compare to plants?
 
