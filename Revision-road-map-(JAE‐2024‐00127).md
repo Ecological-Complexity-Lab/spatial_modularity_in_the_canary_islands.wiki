@@ -53,7 +53,7 @@ Figure 2 is confusing, and it references another figure without providing a corr
 
 Considering that this manuscript extends beyond methodological aspects, the discussion should also address island biogeography issues. Currently, the discussion is lacking in depth and somewhat repetitive. I believe addressing these points will enhance the quality of the paper.
 
-**RE: We have revised several parts of the manuscript, including the discussion, to incorporate the points addressed by both reviewers. The revised discussion now includes a more detailed explanation of the observed patterns, sampling effort, and the application of our findings to continental systems (#Line^15). Additionally, we have expanded the discussion to address island biogeography issues in greater depth. Each change we made is indicated in the point-by-point responses to the reviewers' comments.**
+**RE: We have revised several parts of the manuscript, including the discussion, to incorporate the points addressed by both reviewers. The revised discussion now includes a more detailed explanation of the observed patterns, sampling effort, and the application of our findings to continental systems (see #Line^15 as an example). Additionally, we have expanded the discussion to address island biogeography issues in greater depth. Each change we made is indicated in the point-by-point responses to the reviewers' comments.**
 
 
 # Reviewer 2:
