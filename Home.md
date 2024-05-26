@@ -5,6 +5,7 @@ Our goal is to test for distance decay in structure between insular communities 
 * R- All used code.
 * csvs_nuevo- Every notable output saved as a csv.
 * graphs- Every graph created as a part of this project.
+* Extra_analysis- Previous analysis not used in the main manuscript.
 
 
 # R (utility):
